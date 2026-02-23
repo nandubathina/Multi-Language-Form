@@ -1,0 +1,75 @@
+<mvc:View
+    id="mainView"
+    controllerName="com.nandini.project1.project1.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form">
+
+    <Page
+        id="pageMain"
+        title="{i18n>Registration Form}">
+
+        <!-- Language Buttons -->
+        <HBox
+            id="langBar"
+            class="sapUiSmallMargin">
+
+            <Button id="btnEnglish" text="English" press="onEnglish"/>
+            <Button id="btnTelugu" text="తెలుగు" press="onTelugu" class="sapUiTinyMarginBegin"/>
+            <Button id="btnHindi" text="हिंदी" press="onHindi" class="sapUiTinyMarginBegin"/>
+            <Button id="btnTamil" text="தமிழ்" press="onTamil" class="sapUiTinyMarginBegin"/>
+
+        </HBox>
+
+        <!-- Registration Form Container -->
+        <Panel
+            id="panelForm"
+            headerText="{i18n>title}"
+            class="sapUiMediumMargin"
+            expandable="false">
+
+            <!-- Form -->
+   <f:SimpleForm
+    id="sfStudentRegistration"
+    layout="ResponsiveGridLayout"
+    editable="true">
+
+    <Label id="lblStudentName" text="{i18n>studentName}" />
+    <Input id="inpStudentName" placeholder="{i18n>phStudentName}" width="400px"/>
+
+    <Label id="lblStudentId" text="{i18n>studentId}" />
+    <Input id="inpStudentId" placeholder="{i18n>phStudentId}" width="400px"/>
+
+    <Label id="lblEmail" text="{i18n>email}" />
+    <Input id="inpEmail" type="Email" placeholder="{i18n>phEmail}" width="400px"/>
+
+    <Label id="lblMobile" text="{i18n>mobile}" />
+    <Input id="inpMobile" placeholder="{i18n>phMobile}" width="400px"/>
+
+    <Label id="lblCourse" text="{i18n>course}" />
+    <Input id="inpCourse" placeholder="{i18n>phCourse}" width="400px"/>
+
+    <Label id="lblAddress" text="{i18n>address}" />
+    <TextArea id="txtAddress" rows="3" placeholder="{i18n>phAddress}" width="400px"/>
+
+</f:SimpleForm>
+
+
+
+            <!-- Submit Button (BOTTOM RIGHT) -->
+            <HBox
+    id="submitBar"
+    justifyContent="Center"
+    class="sapUiSmallMarginTop">
+
+    <Button
+        id="btnSubmit"
+        text="{i18n>submit}"
+        type="Emphasized"
+        press="onSubmit"/>
+</HBox>
+
+        </Panel>
+
+    </Page>
+</mvc:View>
